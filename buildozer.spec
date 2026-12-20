@@ -1,15 +1,16 @@
 [app]
-title = Converter
-package.name = converter
-package.domain = org.example
-version = 1.0
+title = PY to APK
+package.name = pytoapk
+package.domain = app.uyura2013
+version = 1.0.0
 source.dir = .
-source.include_exts = py
+source.include_exts = py,kv,png,jpg,jpeg,atlas,txt,json
 requirements = python3,kivy
 orientation = portrait
 fullscreen = 0
+android.minapi = 23
 android.accept_sdk_license = True
 
 [buildozer]
 log_level = 2
-warn_on_root = 1
+warn_on_root = 0
