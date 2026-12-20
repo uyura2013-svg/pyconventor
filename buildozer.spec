@@ -9,6 +9,7 @@ requirements = python3,kivy
 orientation = portrait
 fullscreen = 0
 android.minapi = 23
+android.build_tools_version = 35.0.0
 android.accept_sdk_license = True
 
 [buildozer]
